@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bezpłatna nauka rachunkowości: teoria, ćwiczenia księgowe, wynik finansowy i quizy po polsku i angielsku.">
+<title>Rachunkowość – nauka</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="lang" class="langbtn" aria-label="Switch to English">EN</button>
+<header>
+  <div class="head">
+    <h1 id="title"></h1>
+    <select id="chapter" aria-label="Rozdział">
+      <option value="1" data-en="Chapter 1">Rozdział 1</option>
+      <option value="2" data-en="Chapter 2">Rozdział 2</option>
+      <option value="9" data-en="Chapter 9">Rozdział 9</option>
+    </select>
+  </div>
+  <nav>
+    <button data-tab="theory" data-en="Theory">Teoria</button>
+    <button data-tab="board" data-en="Posting">Księgowanie</button>
+    <button data-tab="calc" data-en="Financial result">Wynik finansowy</button>
+    <button data-tab="quiz" data-en="Quiz">Quiz</button>
+  </nav>
+</header>
+
+<main>
+  <section id="theory" class="tab">
+    <div class="rules">
+      <div class="card">
+        <h2 data-en="The T-account">Konto „T”</h2>
+        <div class="tdemo">
+          <span data-en="Dr (Debit)<br><small>left side</small>">Wn (Debet)<br><small>lewa strona</small></span>
+          <span data-en="Cr (Credit)<br><small>right side</small>">Ma (Kredyt)<br><small>prawa strona</small></span>
+        </div>
+        <p data-en="Every operation: total <b>Dr</b> entries = total <b>Cr</b> entries.">Każda operacja: suma zapisów <b>Wn</b> = suma zapisów <b>Ma</b>.</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Direction of entries">Kierunki zapisów</h2>
+        <table>
+          <tr><th></th><th data-en="Increase">Zwiększenie</th><th data-en="Decrease">Zmniejszenie</th><th data-en="Balance">Saldo</th></tr>
+          <tr><td data-en="Assets">Aktywa</td><td data-en="Dr">Wn</td><td data-en="Cr">Ma</td><td data-en="Dr">Wn</td></tr>
+          <tr><td data-en="Liabilities &amp; equity">Pasywa</td><td data-en="Cr">Ma</td><td data-en="Dr">Wn</td><td data-en="Cr">Ma</td></tr>
+          <tr><td data-en="Costs">Koszty</td><td data-en="Dr">Wn</td><td data-en="Cr">Ma</td><td data-en="Dr">Wn</td></tr>
+          <tr><td data-en="Income">Przychody</td><td data-en="Cr">Ma</td><td data-en="Dr">Wn</td><td data-en="Cr">Ma</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="rules" data-ch="1">
+      <div class="card">
+        <h2 data-en="Documents">Dokumenty</h2>
+        <ul>
+          <li data-en="<b>WB</b> – bank statement">  <b>WB</b> – wyciąg bankowy</li>
+          <li data-en="<b>KP</b> – cash receipt voucher"><b>KP</b> – kasa przyjmie (wpłata)</li>
+          <li data-en="<b>KW</b> – cash payment voucher"><b>KW</b> – kasa wypłaci (wypłata)</li>
+          <li data-en="<b>RK</b> – cash report"><b>RK</b> – raport kasowy</li>
+          <li data-en="<b>PK</b> – accounting instruction (internal document)"><b>PK</b> – polecenie księgowania</li>
+          <li data-en="<b>FV</b> – VAT invoice"><b>FV</b> – faktura VAT</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 data-en="Bills of exchange">Weksle</h2>
+        <p data-en="<b>Face value</b> = amount of the debt + discount."><b>Suma wekslowa</b> = kwota długu + dyskonto.</p>
+        <p data-en="<b>Own</b> bill (to a supplier): Dr Payables to suppliers + Dr Finance costs (discount) / Cr Bills of exchange payable.">Weksel <b>własny</b> (dla dostawcy): Wn Rozrachunki z dostawcami + Wn Koszty finansowe (dyskonto) / Ma Zobowiązania wekslowe.</p>
+        <p data-en="<b>Third-party</b> bill (from a customer): Dr Other cash assets / Cr Receivables from customers + Cr Finance income (discount).">Weksel <b>obcy</b> (od odbiorcy): Wn Inne środki pieniężne / Ma Rozrachunki z odbiorcami + Ma Przychody finansowe (dyskonto).</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Cards">Karty</h2>
+        <p data-en="<b>Credit card</b>: payment → Cr Other settlements; statement → Dr Other settlements / Cr Bank loans; repayment → Dr Bank loans / Cr Current account."><b>Kredytowa</b>: płatność → Ma Pozostałe rozrachunki; zestawienie → Wn Pozostałe rozrachunki / Ma Kredyty bankowe; spłata → Wn Kredyty / Ma Rachunek bieżący.</p>
+        <p data-en="<b>Debit card</b>: money leaves the Current account immediately."><b>Płatnicza (debetowa)</b>: pieniądze schodzą od razu z Rachunku bieżącego.</p>
+        <p data-en="<b>Terminal</b> (customer pays by card): Dr Other settlements → received in the current account less the fee (External services)."><b>Terminal</b> (klient płaci kartą): Wn Pozostałe rozrachunki → wpływ na RB minus prowizja (Usługi obce).</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Costs in this book">Koszty w tej książce</h2>
+        <p data-en="Bank fees → <b>External services</b> (by nature) and additionally <b>Dr Administrative costs / Cr Cost settlement</b> (by function). Interest → <b>Finance costs</b>.">Prowizje bankowe → <b>Usługi obce</b> (układ rodzajowy) i dodatkowo <b>Wn Koszty zarządu / Ma Rozliczenie kosztów</b> (układ funkcjonalny). Odsetki → <b>Koszty finansowe</b>.</p>
+      </div>
+    </div>
+
+    <div class="rules" data-ch="2" hidden>
+      <div class="card">
+        <h2 data-en="Exchange rates">Kursy walut</h2>
+        <ul>
+          <li data-en="<b>Origination</b> (invoice): NBP average rate of the previous day"><b>Powstanie</b> (faktura): średni kurs NBP z dnia poprzedzającego</li>
+          <li data-en="<b>Receivable collected</b>: bank buying rate"><b>Wpływ należności</b>: kurs kupna banku</li>
+          <li data-en="<b>Payable paid</b>: bank selling rate"><b>Zapłata zobowiązania</b>: kurs sprzedaży banku</li>
+          <li data-en="<b>Balance-sheet valuation</b>: NBP average on the balance-sheet date"><b>Wycena bilansowa</b>: średni kurs NBP z dnia bilansowego</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 data-en="Exchange differences">Różnice kursowe</h2>
+        <p data-en="Receivable shrinks or payable grows → <b>negative</b> → Dr Finance costs.<br>Receivable grows or payable shrinks → <b>positive</b> → Cr Finance income.">Należność maleje albo zobowiązanie rośnie → <b>ujemne</b> → Wn Koszty finansowe.<br>Należność rośnie albo zobowiązanie maleje → <b>dodatnie</b> → Ma Przychody finansowe.</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Impairment allowances">Odpisy aktualizujące</h2>
+        <p data-en="Create: Dr Other operating expenses (principal) / Dr Finance costs (interest) – Cr Allowances.<br>Debtor pays: reverse – Dr Allowances / Cr Other operating income (or Finance income).<br>Uncollectable, covered: Dr Allowances / Cr Receivables.">Tworzenie: Wn PKO (należność główna) / Wn KF (odsetki) – Ma Odpisy aktualizujące.<br>Dłużnik płaci: rozwiązanie – Wn Odpisy / Ma PPO (lub PF).<br>Nieściągalna, objęta odpisem: Wn Odpisy / Ma Rozrachunki z odbiorcami.</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Liability, provision or contingent?">Zobowiązanie, rezerwa czy warunkowe?</h2>
+        <p data-en="<b>Liability</b> – amount and date certain.<br><b>Provision</b> – probable outflow, uncertain amount or date: create (cost), use, release the rest.<br><b>Contingent</b> – outflow unlikely: off-balance only."><b>Zobowiązanie</b> – kwota i termin pewne.<br><b>Rezerwa</b> – wypływ prawdopodobny, niepewna kwota lub termin: utworzenie (koszt), wykorzystanie, rozwiązanie reszty.<br><b>Warunkowe</b> – wypływ mało prawdopodobny: tylko pozabilansowo.</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Payroll">Lista płac</h2>
+        <p data-en="Gross: Dr Salaries / Cr Payroll settlements.<br>Deductions (employee ZUS, health, PIT, insurance): Dr Payroll settlements / Cr ZUS, Other tax settlements, Other settlements.<br>Net paid: Dr Payroll settlements / Cr Current account or Cash.<br>Employer ZUS: Dr Social security and other benefits / Cr ZUS.">Brutto: Wn Wynagrodzenia / Ma Rozrachunki z tytułu wynagrodzeń.<br>Potrącenia (ZUS pracownika, zdrowotne, PIT, PZU): Wn Rozrachunki z tyt. wynagrodzeń / Ma ZUS, Pozostałe rozrachunki z tyt. podatków, Pozostałe rozrachunki.<br>Wypłata netto: Wn Rozrachunki z tyt. wynagrodzeń / Ma Rachunek bieżący lub Kasa.<br>ZUS pracodawcy: Wn Ubezpieczenia społeczne i inne świadczenia / Ma ZUS.</p>
+      </div>
+    </div>
+
+    <div class="rules" data-ch="9" hidden>
+      <div class="card">
+        <h2 data-en="Two cost layouts">Dwa układy kosztów</h2>
+        <p data-en="<b>By nature</b> (group 4): depreciation, materials used, external services, salaries, taxes… → Dr the cost-by-nature account."><b>Rodzajowy</b> (zespół 4): amortyzacja, zużycie materiałów, usługi obce, wynagrodzenia, podatki… → Wn konto rodzajowe.</p>
+        <p data-en="<b>Functional</b> (group 5): Dr Main production / Administrative costs / Selling costs, Cr <b>Cost settlement</b>."><b>Kalkulacyjny</b> (zespół 5): Wn Produkcja podstawowa / Koszty zarządu / Koszty sprzedaży, Ma <b>Rozliczenie kosztów</b>.</p>
+        <p data-en="Year end: Dr Cost settlement / Cr Costs by nature.">Koniec roku: Wn Rozliczenie kosztów / Ma Koszty rodzajowe.</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Goods at planned cost">Wyroby wg kosztu planowanego</h2>
+        <p data-en="1. Receipt: Dr Finished goods / Cr Production cost settlement (plan).">1. Przyjęcie: Wn Wyroby gotowe / Ma Rozliczenie kosztów działalności (plan).</p>
+        <p data-en="2. Actual cost: Dr Production cost settlement / Cr Main production.">2. Koszt rzeczywisty: Wn Rozliczenie kosztów działalności / Ma Produkcja podstawowa.</p>
+        <p data-en="3. Difference → Variances: <b>Dr</b> when actual &gt; planned (unfavourable), <b>Cr</b> when lower (favourable).">3. Różnica → Odchylenia: <b>Wn</b> gdy rzeczywisty &gt; planowany (niekorzystne), <b>Ma</b> gdy mniejszy (korzystne).</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Variance markup">Narzut odchyleń</h2>
+        <p data-en="<b>Wo</b> = (opening variances + variances on goods received) / (opening goods + receipts at planned cost) × 100%"><b>Wo</b> = (odchylenia Sp + odchylenia przyjętych) / (wyroby Sp + przyjęcia wg planu) × 100%</p>
+        <p data-en="<b>Nz</b> = goods sold at planned cost × Wo / 100"><b>Nz</b> = sprzedane wg planu × Wo / 100</p>
+        <p data-en="Nz &gt; 0: Dr Cost of products sold / Cr Variances. Nz &lt; 0: Dr Variances / Cr Cost of products sold.">Nz &gt; 0: Wn KWSP / Ma Odchylenia. Nz &lt; 0: Wn Odchylenia / Ma KWSP.</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Functional variant">Wariant kalkulacyjny</h2>
+        <p data-en="Sales revenue<br>− cost of products and goods sold<br>− selling costs − administrative costs<br>= <b>result on sales</b>">Przychody ze sprzedaży<br>− koszt sprzedanych produktów, towarów<br>− koszty sprzedaży − koszty zarządu<br>= <b>wynik ze sprzedaży</b></p>
+      </div>
+      <div class="card">
+        <h2 data-en="Comparative variant">Wariant porównawczy</h2>
+        <p data-en="Sales revenue<br>± change in inventory of products<br>− costs by nature − value of goods sold<br>= <b>result on sales</b>">Przychody ze sprzedaży<br>± zmiana stanu produktów<br>− koszty rodzajowe − wartość sprzedanych towarów<br>= <b>wynik ze sprzedaży</b></p>
+        <p data-en="Change in inventory = costs by nature − (cost of products sold + selling + administrative); positive = increase.">Zmiana stanu = koszty rodzajowe − (KWSP + KS + KOZ); dodatnia = zwiększenie.</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Then – both variants">Dalej – oba warianty</h2>
+        <p data-en="Result on sales + other operating income − other operating expenses = <b>operating result</b><br>+ finance income − finance costs = <b>gross result</b><br>− income tax (19%) = <b>net result</b>">Wynik ze sprzedaży + PPO − PKO = <b>wynik z działalności operacyjnej</b><br>+ PF − KF = <b>wynik brutto</b><br>− podatek dochodowy (19%) = <b>wynik netto</b></p>
+      </div>
+      <div class="card">
+        <h2 data-en="Complaints">Reklamacje</h2>
+        <p data-en="<b>Accepted</b>: correcting invoice (Dr Revenue, Dr VAT / Cr Receivables from customers), cost correction (Dr Products held outside the entity / Cr Cost of products sold), return (Dr Finished goods / Cr Products held outside the entity), variance correction."><b>Uznana</b>: faktura korygująca (Wn Przychody, Wn VAT / Ma Rozrachunki z odbiorcami), korekta kosztu (Wn Produkty poza jednostką / Ma KWSP), zwrot (Wn Wyroby / Ma Produkty poza jednostką), korekta odchyleń.</p>
+        <p data-en="<b>Rejected, in court</b>: contingent liability – off-balance (single-sided) entry."><b>Nieuznana, w sądzie</b>: zobowiązanie warunkowe – zapis pozabilansowy (jednostronny).</p>
+      </div>
+      <div class="card">
+        <h2 data-en="Work in progress">Produkcja w toku</h2>
+        <p data-en="The Main production balance after receiving goods = work in progress → Dr Semi-finished products and work in progress / Cr Main production.">Saldo Produkcji podstawowej po przyjęciu wyrobów = produkcja w toku → Wn Półprodukty i produkty w toku / Ma Produkcja podstawowa.</p>
+        <p data-en="In the exercises “OB” on an account means the opening balance <b>or turnover</b>.">W zadaniach „Sp.” na koncie oznacza stan początkowy <b>lub obroty</b>.</p>
+      </div>
+    </div>
+
+    <h2 class="sub" data-en="How the accounts work">Jak działają konta</h2>
+    <div id="theory-accounts" class="grid"></div>
+  </section>
+
+  <section id="board" class="tab" hidden>
+    <div class="toolbar">
+      <label><span data-en="Exercise">Zadanie</span> <select id="task"></select></label>
+      <span id="progress"></span>
+    </div>
+    <details id="intro"><summary data-en="Exercise text">Treść zadania</summary><p></p></details>
+    <div id="panel">
+      <p id="optext"></p>
+      <div id="pool" class="zone pool" data-zone="pool" tabindex="0"></div>
+      <p class="help" data-en="Drag an amount onto the <b>Dr</b> or <b>Cr</b> side of the right account (or click the amount, then the account side).">Przeciągnij kwotę na stronę <b>Wn</b> lub <b>Ma</b> właściwego konta (albo kliknij kwotę, potem stronę konta).</p>
+      <div class="actions">
+        <button id="check" class="primary" data-en="Check">Sprawdź</button>
+        <button id="hint" data-en="Hint">Podpowiedź</button>
+        <button id="solve" data-en="Show solution">Pokaż rozwiązanie</button>
+        <button id="solveAll" data-en="Solve the whole exercise">Rozwiąż całe zadanie</button>
+        <button id="next" class="primary" hidden></button>
+        <button id="explainBtn" class="explainbtn" aria-controls="explain"></button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <div id="explain" class="explain" hidden></div>
+    </div>
+    <div id="accounts" class="grid"></div>
+  </section>
+
+  <section id="calc" class="tab" hidden>
+    <h2 data-en="Income statement (chapter 9)">Rachunek wyników (rozdział 9)</h2>
+    <div class="toolbar">
+      <label><span data-en="Exercise">Zadanie</span> <select id="ctask"></select></label>
+    </div>
+    <div class="card">
+      <p class="help" id="chelp"></p>
+      <p id="cnote" class="why"></p>
+      <div class="scroll"><table id="citems"></table></div>
+      <div id="cfields" class="fields"></div>
+      <div class="actions">
+        <button id="ccheck" class="primary" data-en="Check">Sprawdź</button>
+        <button id="csolve" data-en="Show solution">Pokaż rozwiązanie</button>
+      </div>
+      <p id="cfeedback" role="status" class="pre"></p>
+    </div>
+
+    <h2 class="sub" data-en="Practice: variance markup (random problems)">Trening: narzut odchyleń (losowe zadania)</h2>
+    <div class="card">
+      <p id="nq"></p>
+      <div id="nfields" class="fields"></div>
+      <div class="actions">
+        <button id="ncheck" class="primary" data-en="Check">Sprawdź</button>
+        <button id="nsolve" data-en="Show solution">Pokaż rozwiązanie</button>
+        <button id="nnew" data-en="New problem">Nowe zadanie</button>
+      </div>
+      <p id="nfeedback" role="status" class="pre"></p>
+    </div>
+  </section>
+
+  <section id="quiz" class="tab" hidden>
+    <div class="toolbar">
+      <label><span data-en="Questions">Pytania</span>
+        <select id="qmode">
+          <option value="mix" data-en="Mixed">Mieszane</option>
+          <option value="theory" data-en="Theory">Teoria</option>
+          <option value="ops" data-en="Operations from exercises">Operacje z zadań</option>
+        </select>
+      </label>
+      <button id="qstart" class="primary" data-en="New round (10 questions)">Nowa runda (10 pytań)</button>
+      <span id="qscore"></span>
+    </div>
+    <div id="qbox" class="card"></div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script src="data9.js"></script>
+<script src="i18n.js"></script>
+<script src="explain.js"></script>
+<script src="ch2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
